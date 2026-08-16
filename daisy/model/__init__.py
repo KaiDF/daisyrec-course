@@ -1,4 +1,5 @@
 from daisy.model.EASERecommender import EASE
+from daisy.model.BiasMFRecommender import BiasMF
 from daisy.model.FMRecommender import FM
 from daisy.model.Item2VecRecommender import Item2Vec
 from daisy.model.KNNCFRecommender import ItemKNNCF, UserKNNCF
