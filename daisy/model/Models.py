@@ -8,6 +8,9 @@ def RecommenderModel(algo_name: str) -> GeneralRecommender:
     if algo_name == 'mf':
         from .MFRecommender import MF
         return MF
+    elif algo_name == 'biasmf':
+        from .BiasMFRecommender import BiasMF
+        return BiasMF
     elif algo_name == 'fm':
         from .FMRecommender import FM
         return FM
@@ -50,4 +53,3 @@ def RecommenderModel(algo_name: str) -> GeneralRecommender:
 
 
     
-
